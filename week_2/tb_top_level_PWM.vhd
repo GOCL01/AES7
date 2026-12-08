@@ -69,7 +69,7 @@ process begin
     wait for 400us; --(20ns * 20000 cycles)
         tb_SEL <= "010";
     wait for 400us; --(20ns * 20000 cycles)
-        tb_SEL <= "1000";
+        tb_SEL <= "100";
     wait for 400us; --(20ns * 20000 cycles)
 
     -- TODO : add all combinations
